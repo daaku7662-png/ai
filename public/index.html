@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0b1020">
+    <title>Simple Chat</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <main class="chat">
+      <header class="header">
+        <a class="brand" href="#" aria-label="Simple Chat home">
+          <span class="brand-icon" aria-hidden="true">✦</span>
+          <span>Simple Chat</span>
+        </a>
+        <div class="header-actions">
+          <span class="user-name" id="user-name"></span>
+          <button class="clear-button" id="clear-chat" type="button">Clear chat</button>
+          <button class="logout-button" id="logout-button" type="button">Logout</button>
+        </div>
+      </header>
+
+      <section class="conversation" id="conversation" aria-label="Chat">
+        <div class="welcome" id="welcome">
+          <div class="welcome-icon" aria-hidden="true">✦</div>
+          <h1>How can I help?</h1>
+          <p>Ask a question and get a response from AI.</p>
+        </div>
+        <div class="messages" id="messages" aria-live="polite"></div>
+      </section>
+
+      <form class="composer" id="chat-form">
+        <label class="sr-only" for="message-input">Write a message</label>
+        <textarea
+          id="message-input"
+          rows="1"
+          maxlength="2000"
+          placeholder="Write a message..."
+          autocomplete="off"
+          required
+        ></textarea>
+        <button class="send-button" type="submit" aria-label="Send message">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 19V5M6 11l6-6 6 6"></path>
+          </svg>
+        </button>
+      </form>
+      <p class="note">AI can make mistakes. Check important information.</p>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sign Up | Simple Chat</title>
+    <link rel="stylesheet" href="/style.css">
+  </head>
+  <body class="auth-page">
+    <main class="auth-card">
+      <a class="brand auth-brand" href="/login">
+        <span class="brand-icon" aria-hidden="true">✦</span>
+        <span>Simple Chat</span>
+      </a>
+      <h1>Create account</h1>
+      <p class="auth-subtitle">Join Simple Chat in a few seconds.</p>
+      <form id="signup-form" class="auth-form">
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" autocomplete="name" minlength="2" required>
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" autocomplete="email" required>
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" autocomplete="new-password" minlength="6" required>
+        <label for="confirm-password">Confirm Password</label>
+        <input id="confirm-password" name="confirmPassword" type="password" autocomplete="new-password" minlength="6" required>
+        <p id="auth-message" class="auth-message" role="alert"></p>
+        <button class="auth-submit" type="submit">Register</button>
+      </form>
+      <p class="auth-link">Already have an account? <a href="/login">Login</a></p>
+    </main>
+    <script src="/auth.js"></script>
+  </body>
+</html>
